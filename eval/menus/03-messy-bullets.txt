@@ -1,0 +1,23 @@
+target margin 70%
+
+what i pay:
+- espresso beans: $72 for 5 lbs
+- whole milk: $3.89 per gallon
+- oat milk: $4.29 / half gallon
+- chai concentrate: $5.99 per 32 oz
+- 16 oz cups: $65 per case of 500
+
+drinks:
+- iced latte 16oz ($5.25):
+  - espresso beans 20g
+  - whole milk 10 oz
+  - 16 oz cups
+- dirty chai ($5.75) sells 30/day:
+  - chai concentrate 6 oz
+  - oat milk 6 oz
+  - espresso beans 18 g
+  - 16 oz cups
+- cold brew (5.00):
+  - cold brew concentrate 8 oz
+  - 16 oz cups
+call vendor re: grinder burrs

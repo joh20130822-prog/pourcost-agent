@@ -1,0 +1,28 @@
+Target: 28%
+Waste: 5%
+
+INGREDIENTS
+Espresso beans: $19.50 per 1 kg
+Whole milk: $4.20 per gallon
+Oat milk: $3.49 per 1 L
+Vanilla syrup: $11.00 per 750 ml
+Chocolate sauce: $14 per 64 oz
+12oz cup + lid: $120 per case of 1000
+16oz cup + lid: $140 per case of 1000
+Croissant: $1.35 each
+Matcha powder: $32 per 1 lb
+
+MENU
+Espresso — $3.25 — 90/week: espresso beans 18g, 12oz cup + lid
+Latte 12oz — $4.75 — 310/week: espresso beans 18 g, whole milk 9 oz, 12oz cup + lid
+Oat latte 16oz — $5.50 — 180/week: espresso beans 18g, oat milk 360 ml, 16oz cup + lid
+Vanilla oat latte 16oz — $5.75 — 95/week: espresso beans 18g, oat milk 340ml, vanilla syrup 30 ml, 16oz cup + lid
+Mocha 12oz — $5.25: espresso beans 18g, whole milk 8 oz, chocolate sauce 1 oz, 12oz cup + lid
+Matcha latte 16oz — $5.95 — 60/week:
+  - matcha powder 4 g
+  - oat milk 360 ml
+  - 16oz cup + lid
+Cold brew 16oz — $5.00: cold brew concentrate 150 ml, 16oz cup + lid
+
+PASTRIES
+Croissant — $3.75 — 120/week: croissant

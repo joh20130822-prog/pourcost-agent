@@ -1,0 +1,15 @@
+{
+  "name": "pourcost-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pourcost: a Druve agent that costs every drink on a cafe menu, shows which ones lose margin, and says what to change.",
+  "scripts": {
+    "test": "node --test test/",
+    "try": "druve dev test index.mjs \"$(cat examples/sample-menu.txt)\"",
+    "eval": "node eval/run.mjs"
+  },
+  "dependencies": {
+    "@druve/cli": "^0.7.0"
+  }
+}

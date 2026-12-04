@@ -1,0 +1,13 @@
+Target: 22%
+Waste: 3%
+
+COSTS
+Kaffeebohnen: €24.00 per 1 kg
+Hafermilch: €14.40 per case of 6 L
+Vollmilch: €1.19 per 1 L
+Becher 300ml: €45 per 1000
+
+MENU
+Cappuccino — €3.60 — 400/week: kaffeebohnen 18g, vollmilch 120 ml, becher 300ml 1
+Hafer cappuccino — €3.90 — 150/week: kaffeebohnen 18g, hafermilch 120 ml, becher 300ml 1
+Doppio — €3.20: kaffeebohnen 18 g, becher 300ml 1

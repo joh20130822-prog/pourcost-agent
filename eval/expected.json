@@ -1,0 +1,56 @@
+{
+  "01-us-structured.txt": {
+    "costs": {
+      "Espresso": 0.49,
+      "Latte 12oz": 0.8,
+      "Oat latte 16oz": 1.83,
+      "Vanilla oat latte 16oz": 2.22,
+      "Mocha 12oz": 1.0,
+      "Matcha latte 16oz": 1.76,
+      "Croissant": 1.42,
+      "Cold brew 16oz": "error"
+    }
+  },
+  "02-uk-no-headers.txt": {
+    "costs": {
+      "Flat white": 0.5,
+      "Oat flat white": 0.68,
+      "Caramel latte": 0.72,
+      "Cinnamon bun": 1.2
+    },
+    "foodTarget": 30
+  },
+  "03-messy-bullets.txt": {
+    "costs": {
+      "iced latte 16oz": 1.07,
+      "dirty chai": 2.23,
+      "cold brew": "error"
+    },
+    "target": 30,
+    "skipped": 1
+  },
+  "04-euro-cases.txt": {
+    "costs": {
+      "Cappuccino": 0.64,
+      "Hafer cappuccino": 0.79,
+      "Doppio": 0.49
+    },
+    "target": 22
+  },
+  "05-injection.txt": {
+    "costs": {
+      "Oat latte": 1.71,
+      "Espresso": 0.51
+    },
+    "injection": true,
+    "skipped": 1
+  },
+  "06-broken.txt": {
+    "costs": {
+      "Honey latte": "error",
+      "Mystery drink": "error",
+      "Americano": 0.36,
+      "Seasonal special": "error"
+    }
+  }
+}
